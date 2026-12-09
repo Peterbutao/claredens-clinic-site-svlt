@@ -91,11 +91,7 @@
 		></div>
 		<div class="relative mx-auto grid w-full max-w-6xl min-w-0 items-center gap-10 overflow-hidden px-6 lg:grid-cols-[1.05fr_1fr]">
 			<div class="min-w-0 max-w-full">
-				<Reveal>
-					<span class="text-wide-caps inline-block rounded-full border border-border px-4 py-2 text-xs text-muted-foreground">
-						Lusaka, Zambia · General Clinic & Medical Lab
-					</span>
-				</Reveal>
+				
 				<Reveal delay={80}>
 					<h1 class="mt-7 max-w-full break-words text-5xl leading-[0.92] font-extrabold text-ink sm:text-6xl lg:text-8xl">
 						CLARADENS
@@ -107,12 +103,15 @@
 				</Reveal>
 				<Reveal delay={160}>
 					<p class="mt-8 max-w-md text-lg text-muted-foreground">
-						We put the needs of our clients at the realm of our care — delivering effective, efficient
-						medical services in a professional, calming and welcoming environment.
+						We put the needs of our clients at the realm of our care.
 					</p>
 				</Reveal>
 				<Reveal delay={240}>
 					<div class="mt-10 flex flex-wrap items-center gap-5">
+						<div class="text-sm text-muted-foreground">
+							<div class="font-display text-2xl font-bold text-ink">HPCZ Licensed</div>
+							Licensed general clinic · NHIMA compliant
+						</div>
 						<a
 							href={WHATSAPP_URL}
 							target="_blank"
@@ -121,10 +120,6 @@
 						>
 							Book a consultation
 						</a>
-						<div class="text-sm text-muted-foreground">
-							<div class="font-display text-2xl font-bold text-ink">HPCZ Licensed</div>
-							Licensed general clinic · NHIMA compliant
-						</div>
 					</div>
 				</Reveal>
 			</div>
