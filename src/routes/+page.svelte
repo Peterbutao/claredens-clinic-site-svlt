@@ -241,26 +241,23 @@
 					{@const isActive = activePartner === i}
 					<Reveal delay={i * 70}>
 						<div
-							class="glass-logo group relative isolate flex h-28 items-center justify-center overflow-hidden rounded-[1.75rem] p-5 transition-all duration-700 sm:h-32 {isActive
-								? '-translate-y-1 shadow-[0_18px_44px_-18px_oklch(0.45_0.14_260_/_32%),inset_0_1px_0_oklch(1_0_0_/_28%)] bg-white/20 border-white/40'
-								: 'shadow-none opacity-95 hover:-translate-y-1 hover:shadow-[0_18px_44px_-18px_oklch(0.45_0.14_260_/_20%),inset_0_1px_0_oklch(1_0_0_/_22%)]'}"
+							class="group relative flex h-28 items-center justify-center p-5 sm:h-32"
 						>
-							<!-- hairline edge -->
+							<!-- glass behind partner logos commented out
 							<div
 								class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"
 							></div>
-							<!-- subtle sheen - no white fill -->
 							<div
 								class="pointer-events-none absolute inset-0 rounded-[inherit] sheen opacity-[0.04] mix-blend-overlay transition-opacity duration-700 {isActive
 									? 'opacity-[0.1]'
 									: 'group-hover:opacity-[0.08]'}"
 							></div>
-							<!-- diagonal shine sweep on hover - very subtle -->
 							<div
 								class="pointer-events-none absolute inset-0 -translate-x-full rounded-[inherit] opacity-0 transition duration-700 {isActive
 									? 'translate-x-0 opacity-30'
 									: 'group-hover:translate-x-0 group-hover:opacity-40'} glass-shine"
 							></div>
+							-->
 
 							<img
 								src={partner.src}
