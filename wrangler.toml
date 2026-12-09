@@ -1,0 +1,5 @@
+name = "claradens-clinic"
+compatibility_date = "2025-09-01"
+
+# Cloudflare Pages — adapter handles output dir and assets automatically
+# https://svelte.dev/docs/kit/adapter-cloudflare
