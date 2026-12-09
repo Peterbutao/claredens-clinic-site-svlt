@@ -129,7 +129,7 @@
 				</Reveal>
 			</div>
 
-			<div class="relative">
+			<div class="relative order-first lg:order-last">
 				{#if true}
 					{@const p = Math.min(1, Math.max(0, (hero.progress - 0.5) * 2))}
 					<div
