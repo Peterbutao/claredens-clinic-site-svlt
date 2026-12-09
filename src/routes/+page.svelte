@@ -158,7 +158,8 @@
 	<!-- About -->
 	<section id="about" bind:this={about.ref} class="relative overflow-hidden py-28">
 		<div class="mx-auto grid w-full max-w-6xl min-w-0 gap-14 overflow-hidden px-6 lg:grid-cols-2 lg:items-center">
-			<div>
+
+			<div class="order-2 lg:order-1">
 				
 				<Reveal delay={60}>
 					<h2 class="mt-6 text-5xl font-extrabold text-ink sm:text-6xl">
@@ -187,7 +188,7 @@
 			</div>
 
 			<div
-				class="relative min-w-0"
+				class="order-1 relative min-w-0 lg:order-2"
 				style="transform: translateY({(about.progress - 0.5) * 40}px)"
 			>
 				<Reveal>
