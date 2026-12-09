@@ -77,19 +77,19 @@
 	<meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
 
-<main class="bg-background overflow-x-hidden max-w-full">
+<main class="bg-background overflow-x-clip max-w-full">
 
 	<!-- Hero -->
 	<section
 		id="top"
 		bind:this={hero.ref}
-		class="relative flex min-h-screen items-center overflow-hidden pt-32 pb-20"
+		class="relative flex min-h-screen items-center overflow-x-clip pt-32 pb-20"
 	>
 		<div
 			class="pointer-events-none absolute -top-40 right-[-10%] h-[min(45rem,120vw)] w-[min(45rem,120vw)] rounded-full sheen blur-3xl opacity-70"
 			style:transform="translateY({Math.min(1, Math.max(0, (hero.progress - 0.5) * 2)) * 120}px)"
 		></div>
-		<div class="relative mx-auto grid w-full max-w-6xl min-w-0 items-center gap-10 overflow-hidden px-6 lg:grid-cols-[1.05fr_1fr]">
+		<div class="relative mx-auto grid w-full max-w-6xl min-w-0 items-center gap-10 px-6 lg:grid-cols-[1.05fr_1fr]">
 			<div class="min-w-0 max-w-full">
 				
 				<Reveal delay={80}>
@@ -102,23 +102,25 @@
 					</h1>
 				</Reveal>
 				<Reveal delay={160}>
-					<p class="mt-8 max-w-md text-lg text-muted-foreground">
+					<p class="mt-5 max-w-md text-lg text-muted-foreground">
 						We put the needs of our clients at the realm of our care.
+						HPCZ Licensed general clinic · NHIMA compliant
 					</p>
 				</Reveal>
 				<Reveal delay={240}>
-					<div class="mt-10 flex flex-wrap items-center gap-5">
+					<div class="mt-5 flex flex-wrap items-center gap-2">
 						<div class="text-sm text-muted-foreground">
-							<div class="font-display text-2xl font-bold text-ink">HPCZ Licensed</div>
-							Licensed general clinic · NHIMA compliant
+							<!-- <div class="font-display text-2xl font-bold text-ink">HPCZ Licensed</div> -->
+							<!-- HPCZ Licensed general clinic · NHIMA compliant -->
 						</div>
 						<a
 							href={WHATSAPP_URL}
 							target="_blank"
 							rel="noopener noreferrer"
-							class="rounded-full bg-primary px-8 py-4 font-semibold text-primary-foreground shadow-[var(--shadow-glass)] transition-transform hover:-translate-y-1"
+							class="w-full rounded-full bg-primary px-15 py-4 text-center font-semibold text-primary-foreground shadow-[var(--shadow-glass)] transition-transform hover:-translate-y-1 sm:w-auto"
 						>
-							Book a consultation
+				
+				        Book a consultation
 						</a>
 					</div>
 				</Reveal>
@@ -196,7 +198,7 @@
 	</section>
 
 	<!-- Partners -->
-	<section id="partners" bind:this={partners.ref} class="relative overflow-hidden pb-28">
+	<section id="partners" bind:this={partners.ref} class="relative overflow-hidden pb-28" style="background-image: linear-gradient(to bottom, transparent 30%, white 100%), linear-gradient(to bottom, rgba(0,0,0,0.35), rgba(0,0,0,0.45)), url('/ABOUT/abt3.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
 		<!-- heart as soft background for partner logos -->
 		<div
 			class="pointer-events-none absolute left-1/2 top-[56%] -translate-x-1/2 -translate-y-1/2 flex w-[min(58rem,140vw)] max-w-none items-center justify-center select-none"
@@ -219,16 +221,16 @@
 		></div>
 		<div class="relative mx-auto w-full max-w-6xl min-w-0 px-6">
 			<Reveal delay={60}>
-					<h2 class="mt-6 text-5xl font-extrabold text-ink sm:text-6xl">
+					<h2 class="mt-6 text-5xl font-extrabold text-white sm:text-6xl">
 						OUR PARTNERS
-						<span class="text-wide-caps mt-2 block text-3xl font-light text-muted-foreground sm:text-4xl">
+						<span class="text-wide-caps mt-2 block text-3xl font-light text-white/90 sm:text-4xl">
 							Trusted partners · insurers & corporates
 						</span>
 					</h2>
 				</Reveal>
 			<Reveal>				
 				<div class="mt-3 flex flex-wrap items-baseline gap-3">	
-					<p class="text-base leading-relaxed text-muted-foreground">
+					<p class="text-base leading-relaxed text-white/90">
 						Proudly working with leading insurers and corporates to make quality healthcare accessible.
 					</p>
 				</div>
@@ -308,7 +310,7 @@
 					width={1200}
 					height={1200}
 					loading="lazy"
-					class="w-full"
+					class="services-image w-full"
 				/>
 			</div>
 			<div class="mt-8 grid gap-6 lg:grid-cols-2">
@@ -535,6 +537,11 @@
 </main>
 
 <style>
+	.services-image {
+		-webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+		mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+	}
+
 	@keyframes services-shake {
 		0%,
 		100% {
